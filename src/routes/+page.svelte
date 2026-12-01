@@ -14,6 +14,14 @@
     <p>literally a cat ΘΔ</p>
   </div>
   <MusicStatus />
+  <div class="p-2 bg-ctp-red-400/50 rounded-md">
+    <p>unfortunately my discord account (@circular) has been suspended for no reason</p>
+    <p>please add me on my new discord account, @__ulysses</p>
+    <br>
+    <p>you should also read this note: <a href="https://circular.is-a-kitty.cat/2026-11-28.txt" class="underline">https://circular.is-a-kitty.cat/2026-11-28.txt</a></p>
+    <p>less important note: <a href="https://circular.is-a-kitty.cat/2026-11-29.txt" class="underline">https://circular.is-a-kitty.cat/2026-11-29.txt</a></p>
+    <p>also please add me on signal! button for that is below with all the other social platforms</p>
+  </div>
   <hr>
   <h1 class="text-4xl italic font-serif">showcase</h1>
   <ShowcaseCard
@@ -65,7 +73,7 @@
   <hr>
   <h1 class="text-4xl italic font-serif">links and socials</h1>
   <div class="flex flex-wrap gap-2 buttons">
-    <Button link="https://discord.com/users/305243321784336384" image="buttons/my/discord.png" alt="discord" title="my username is circular" />
+    <Button link="https://discord.com/users/305243321784336384" image="buttons/my/discord.png" alt="discord" title="my username is circular" disabled />
     <Button link="https://x.com/circlure2" image="buttons/my/twitter.png" alt="twitter" title="im not calling it x lmfao" />
     <Button link="https://github.com/circularsprojects" image="buttons/my/github.png" alt="github" title="github" />
     <Button link="https://last.fm/user/circular_" image="buttons/my/lastfm.png" alt="last.fm" title="music ough" />
