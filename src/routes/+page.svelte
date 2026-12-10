@@ -18,8 +18,9 @@
     <p>unfortunately my discord account (@circular) has been suspended for no reason</p>
     <p>please add me on my new discord account, @__ulysses</p>
     <br>
-    <p>you should also read this note: <a href="https://circular.is-a-kitty.cat/2026-11-28.txt" class="underline">https://circular.is-a-kitty.cat/2026-11-28.txt</a></p>
-    <p>less important note: <a href="https://circular.is-a-kitty.cat/2026-11-29.txt" class="underline">https://circular.is-a-kitty.cat/2026-11-29.txt</a></p>
+    <p>you should read this note: <a href="https://circular.is-a-kitty.cat/2026-12-05.txt" class="underline">https://circular.is-a-kitty.cat/2026-12-05.txt</a></p>
+    <p class="text-xs text-ctp-subtext1">original note: <a href="https://circular.is-a-kitty.cat/2026-11-28.txt" class="underline">https://circular.is-a-kitty.cat/2026-11-28.txt</a></p>
+    <p class="text-xs text-ctp-subtext1">other less important note: <a href="https://circular.is-a-kitty.cat/2026-11-29.txt" class="underline">https://circular.is-a-kitty.cat/2026-11-29.txt</a></p>
     <p>also please add me on signal! button for that is below with all the other social platforms</p>
   </div>
   <hr>
